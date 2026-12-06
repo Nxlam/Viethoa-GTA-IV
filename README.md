@@ -2,6 +2,8 @@ Vẫn đang WIP
 
 
 Với Steam: 
+
+
 B1: Vào Steam
 
 
@@ -16,6 +18,8 @@ B4: Vào thư mục GTAIV, vào common, vào text, sau đó ghi đè file americ
 
 
 Với Cr4ck:
+
+
 B1: Tìm file game
 
 
