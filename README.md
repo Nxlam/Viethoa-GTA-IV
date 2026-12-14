@@ -1,6 +1,6 @@
 Vẫn đang WIP
 
-Status: Update Patch 1.1
+Status: Update Patch 1.1 14/12/2026
 
 
 Với Steam: 
