@@ -1,5 +1,7 @@
 Vẫn đang WIP
 
+Status: Update Patch 1.1
+
 
 Với Steam: 
 
