@@ -4,7 +4,7 @@ CÁCH CÀI (làm đúng thứ tự):
    common\text\american.gxt, common\data\fonts.dat, pc\textures\fonts.wtd, pc\textures\fonts_streamed_1.wtd
 3. Chép 4 file trong gói này vào ĐÚNG các thư mục tương ứng, ghi đè:
    common\text\american.gxt  (bản dịch mới nhất)
-   common\data\fonts.dat     (font tiếng Việt của patch 2019)
+   common\data\fonts.dat     (font tiếng Việt)
    pc\textures\fonts.wtd
    pc\textures\fonts_streamed_1.wtd
 4. Nếu game có thư mục update\ chứa common\text\american.gxt thì thay file đó nữa.
