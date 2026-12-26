@@ -1,0 +1,10 @@
+CÁCH CÀI (làm đúng thứ tự):
+1. Vào thư mục cài game, chỗ có file GTAIV.exe.
+2. Sao lưu 4 file cũ của game (nếu muốn quay lại):
+   common\text\american.gxt, common\data\fonts.dat, pc\textures\fonts.wtd, pc\textures\fonts_streamed_1.wtd
+3. Chép 4 file trong gói này vào ĐÚNG các thư mục tương ứng, ghi đè:
+   common\text\american.gxt  (bản dịch mới nhất)
+   common\data\fonts.dat     (font tiếng Việt của patch 2019)
+   pc\textures\fonts.wtd
+   pc\textures\fonts_streamed_1.wtd
+4. Nếu game có thư mục update\ chứa common\text\american.gxt thì thay file đó nữa.
